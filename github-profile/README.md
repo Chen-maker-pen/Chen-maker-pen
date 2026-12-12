@@ -9,7 +9,7 @@ Right now I'm focused on full-stack TypeScript and Python, applied AI with LLM A
 
 ## Selected work
 
-Two production applications built for MOCOF, an interior design and renovation business in the Klang Valley, and a 3D browser game I'm building.
+Two production applications built for MOCOF, an interior design and renovation business in the Klang Valley, plus a 3D browser game and a cross-platform mobile app I'm building.
 
 <table>
 <tr>
@@ -65,16 +65,35 @@ Two production applications built for MOCOF, an interior design and renovation b
 </tr>
 </table>
 
+<table>
+<tr>
+<td width="36%"><a href="https://github.com/Chen-maker-pen/chit-reminder"><img src="./assets/reminder.svg" width="100%" alt="Chit — chat messages turned into reminders on a phone" /></a></td>
+<td width="64%">
+<sub>04 / MOBILE · FLUTTER</sub>
+<h3><a href="https://github.com/Chen-maker-pen/chit-reminder">Chit · Chat → Reminder</a></h3>
+<p>A Flutter app for Android and iOS that turns chat messages and screenshots into reminders, in Myanmar, English and Chinese.</p>
+<ul>
+<li>Rule-based date and time parser for all three languages that asks when a date is ambiguous instead of guessing.</li>
+<li>On-device text recognition with Google ML Kit, plus opt-in Gemini for Myanmar, and an "Ask Chit" assistant over your reminders.</li>
+<li>Reliable local notifications with per-reminder time zones, and Study buddy groups on Firebase Auth and Firestore with locked-down security rules.</li>
+</ul>
+<p><sub>Flutter · Dart · Firebase · Firestore · ML Kit · Gemini · Kotlin · SwiftUI</sub></p>
+<a href="https://github.com/Chen-maker-pen/chit-reminder"><strong>Explore repository ↗</strong></a>
+</td>
+</tr>
+</table>
+
 [Explore all projects →](https://github.com/Chen-maker-pen?tab=repositories)
 
 ## Technical toolkit
 
 | Area | Technologies |
 | :--- | :--- |
-| Languages | TypeScript, JavaScript, Python, Java, C, C# |
+| Languages | TypeScript, JavaScript, Python, Dart, Java, C, C# |
 | Frontend | React, Next.js, Vue, Vite, Tailwind CSS, Three.js, WebGL, HTML, CSS |
 | Backend & data | Node.js, Express, Python, WebSockets, Firebase, MySQL, SQLite |
-| AI | Gemini API, LLM-assisted extraction and automation |
+| Mobile | Flutter, Android, iOS, Firebase Auth, Cloud Firestore |
+| AI | Gemini API, Google ML Kit, LLM-assisted extraction and automation |
 | Tools & platforms | Git, GitHub Actions, Vercel, Cloudflare Workers, Docker, Blender, Electron, VS Code |
 
 ## How I approach the work
