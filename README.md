@@ -2,75 +2,46 @@
 
 <p><a href="https://chit-naing-portfolio.vercel.app/"><strong>Portfolio ↗</strong></a> &nbsp; / &nbsp; <a href="https://drive.google.com/file/d/1e8TVcxnERbwwUgJrHTDnj3TcUw_70IOZ/view?usp=sharing">Résumé ↗</a> &nbsp; / &nbsp; <a href="https://github.com/Chen-maker-pen?tab=repositories">Repositories ↗</a></p>
 
-I'm **Chit Naing**, a software engineer based in **Malaysia**. I build web applications, automation systems, and practical digital products, with an interest in the architecture that makes them maintainable and the details that make them useful.
+I'm **Chit Naing**, a full-stack software engineer based in **Kuala Lumpur, Malaysia**. I build production web applications for real businesses: customer-facing sites, interactive tools, and AI-assisted workflows that replace manual, error-prone work.
 
-My current focus is full-stack development, system design, and AI integration. I'm also exploring mobile development, cloud technologies, open source, and developer tools.
+Right now I'm focused on full-stack TypeScript and Python, applied AI with LLM APIs, and shipping reliable systems on Vercel with tests and CI behind them.
 
 ## Selected work
 
-A selection of business applications, product experiences, and career-platform concepts.
+Two production applications built for MOCOF, an interior design and renovation business in the Klang Valley.
 
 <table>
 <tr>
-<td width="36%"><a href="https://github.com/Chen-maker-pen/chinese-quotation-converter"><img src="./github-profile/assets/quotation.svg" width="100%" alt="Chinese Quotation Converter — custom conceptual illustration" /></a></td>
+<td width="36%"><a href="https://github.com/Chen-maker-pen/mocof-renovation-studio"><img src="./github-profile/assets/renovation.svg" width="100%" alt="MOCOF Renovation Studio — a 2D floor plan becoming a 3D room" /></a></td>
 <td width="64%">
-<sub>01 / WORKFLOW ENGINEERING</sub>
-<h3><a href="https://github.com/Chen-maker-pen/chinese-quotation-converter">Chinese Quotation Converter</a></h3>
-<p>A business web application for turning Chinese quotation information into a more usable format.</p>
-<p><sub>TypeScript · React</sub></p>
-<a href="https://github.com/Chen-maker-pen/chinese-quotation-converter"><strong>Explore repository ↗</strong></a>
+<sub>01 / PRODUCT ENGINEERING</sub>
+<h3><a href="https://github.com/Chen-maker-pen/mocof-renovation-studio">MOCOF Renovation Studio</a></h3>
+<p>A business website and online design studio where customers estimate their budget, plan their home in 2D and 3D, and send a structured enquiry to the team.</p>
+<ul>
+<li>Interactive 2D/3D planner built on one metre-based model: walls, doors, windows, fixed-size furniture, measurements and undo/redo.</li>
+<li>Turns uploaded floor-plan images into editable wall drafts for review.</li>
+<li>Validated enquiry API with rate limiting, webhook delivery and WhatsApp handoff.</li>
+</ul>
+<p><sub>JavaScript · SVG · Three.js · Python · SQLite · Vercel</sub></p>
+<a href="https://github.com/Chen-maker-pen/mocof-renovation-studio"><strong>Explore repository ↗</strong></a> &nbsp; · &nbsp; <a href="https://mocof-renovation-studio.vercel.app">Visit live site ↗</a>
 </td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td width="36%"><a href="https://github.com/Chen-maker-pen/MOCOF_ai_chatbot"><img src="./github-profile/assets/mocof.svg" width="100%" alt="MOCOF AI Chatbot — custom conceptual illustration" /></a></td>
+<td width="36%"><a href="https://github.com/Chen-maker-pen/mocof-ai-quotation-converter"><img src="./github-profile/assets/converter.svg" width="100%" alt="MOCOF AI Quotation Converter — a Chinese supplier quotation converted by AI into a spreadsheet" /></a></td>
 <td width="64%">
-<sub>02 / APPLIED AI</sub>
-<h3><a href="https://github.com/Chen-maker-pen/MOCOF_ai_chatbot">MOCOF AI Chatbot</a></h3>
-<p>An AI-powered customer assistance system for discovering products and finding information about home renovation and furniture.</p>
-<p><sub>TypeScript · Node.js · AI</sub></p>
-<a href="https://github.com/Chen-maker-pen/MOCOF_ai_chatbot"><strong>Explore repository ↗</strong></a>
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td width="36%"><a href="https://github.com/Chen-maker-pen/Chit-Naing-Portfolio-"><img src="./github-profile/assets/portfolio.svg" width="100%" alt="Personal Portfolio — custom conceptual illustration" /></a></td>
-<td width="64%">
-<sub>03 / WEB EXPERIENCE</sub>
-<h3><a href="https://github.com/Chen-maker-pen/Chit-Naing-Portfolio-">Personal Portfolio</a></h3>
-<p>A home for my projects, technical skills, experience, and development journey.</p>
-<p><sub>TypeScript · React</sub></p>
-<a href="https://github.com/Chen-maker-pen/Chit-Naing-Portfolio-"><strong>Explore repository ↗</strong></a> &nbsp; · &nbsp; <a href="https://chit-naing-portfolio.vercel.app/">Visit live site ↗</a>
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td width="36%"><a href="https://github.com/Chen-maker-pen/nexus"><img src="./github-profile/assets/nexus.svg" width="100%" alt="NEXUS — custom conceptual illustration" /></a></td>
-<td width="64%">
-<sub>04 / CAREER PLATFORM / CONCEPT</sub>
-<h3><a href="https://github.com/Chen-maker-pen/nexus">NEXUS</a></h3>
-<p>A career platform concept exploring professional journeys beyond the traditional resume.</p>
-<p><sub>TypeScript · React</sub></p>
-<a href="https://github.com/Chen-maker-pen/nexus"><strong>Explore repository ↗</strong></a>
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td width="36%"><a href="https://github.com/Chen-maker-pen/nexus-ai_future_career_universe"><img src="./github-profile/assets/nexus-ai.svg" width="100%" alt="NEXUS AI — Future Career Universe — custom conceptual illustration" /></a></td>
-<td width="64%">
-<sub>05 / AI EXPLORATION / CONCEPT</sub>
-<h3><a href="https://github.com/Chen-maker-pen/nexus-ai_future_career_universe">NEXUS AI — Future Career Universe</a></h3>
-<p>An exploration of how AI can connect talent, opportunities, and career development.</p>
-<p><sub>TypeScript · AI</sub></p>
-<a href="https://github.com/Chen-maker-pen/nexus-ai_future_career_universe"><strong>Explore repository ↗</strong></a>
+<sub>02 / APPLIED AI · WORKFLOW AUTOMATION</sub>
+<h3><a href="https://github.com/Chen-maker-pen/mocof-ai-quotation-converter">MOCOF AI Quotation Converter</a></h3>
+<p>Turns Chinese supplier renovation quotations (Excel or PDF) into editable, customer-ready quotations in MYR.</p>
+<ul>
+<li>Gemini-powered extraction and translation, with room-based Area detection and documented conversion recipes.</li>
+<li>Spreadsheet-first editor (A–J grid) where plain-English instructions are applied as audited cell transactions.</li>
+<li>Background conversion jobs via Vercel Blob and GitHub Actions; XLSX and PDF export.</li>
+</ul>
+<p><sub>TypeScript · React · Vite · Express · Gemini API · ExcelJS · Vercel</sub></p>
+<a href="https://github.com/Chen-maker-pen/mocof-ai-quotation-converter"><strong>Explore repository ↗</strong></a> &nbsp; · &nbsp; <a href="https://mocof-ai-quotation-converter-2siq.vercel.app/">Visit live site ↗</a>
 </td>
 </tr>
 </table>
@@ -81,18 +52,19 @@ A selection of business applications, product experiences, and career-platform c
 
 | Area | Technologies |
 | :--- | :--- |
-| Languages | TypeScript, JavaScript, Java, Python, C, C# |
-| Frontend | React, Next.js, Vue, HTML, CSS |
-| Backend & data | Node.js, Express, Firebase, MySQL |
-| Tools & platforms | Git, GitHub, Docker, Electron, VS Code |
+| Languages | TypeScript, JavaScript, Python, Java, C, C# |
+| Frontend | React, Next.js, Vue, Vite, Tailwind CSS, Three.js, HTML, CSS |
+| Backend & data | Node.js, Express, Python, Firebase, MySQL, SQLite |
+| AI | Gemini API, LLM-assisted extraction and automation |
+| Tools & platforms | Git, GitHub Actions, Vercel, Docker, Electron, VS Code |
 
 ## How I approach the work
 
-**Understand the problem.** Clarify the need before choosing the technology.
+**Understand the problem.** Clarify the business need before choosing the technology.
 
 **Design for change.** Keep architecture, usability, and maintainability in view.
 
-**Build, test, improve.** Write readable code, check the behavior, and refine the experience.
+**Build, test, improve.** Write readable code, verify the behaviour with tests, and refine the experience.
 
 ---
 
