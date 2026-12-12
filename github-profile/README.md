@@ -3,13 +3,13 @@
 
 <p><a href="https://chit-naing-portfolio.vercel.app/"><strong>Portfolio ↗</strong></a> &nbsp; / &nbsp; <a href="https://drive.google.com/file/d/1e8TVcxnERbwwUgJrHTDnj3TcUw_70IOZ/view?usp=sharing">Résumé ↗</a> &nbsp; / &nbsp; <a href="https://github.com/Chen-maker-pen?tab=repositories">Repositories ↗</a></p>
 
-I'm **Chit Naing**, a full-stack software engineer based in **Kuala Lumpur, Malaysia**. I build production web applications for real businesses: customer-facing sites, interactive tools, and AI-assisted workflows that replace manual, error-prone work.
+I'm **Chit Naing**, a full-stack software engineer based in **Kuala Lumpur, Malaysia**. I build production web applications for real businesses: customer-facing sites, interactive 3D tools, and AI-assisted workflows that replace manual, error-prone work.
 
 Right now I'm focused on full-stack TypeScript and Python, applied AI with LLM APIs, and shipping reliable systems on Vercel with tests and CI behind them.
 
 ## Selected work
 
-Two production applications built for MOCOF, an interior design and renovation business in the Klang Valley.
+Two production applications built for MOCOF, an interior design and renovation business in the Klang Valley, and a 3D browser game I'm building.
 
 <table>
 <tr>
@@ -47,6 +47,24 @@ Two production applications built for MOCOF, an interior design and renovation b
 </tr>
 </table>
 
+<table>
+<tr>
+<td width="36%"><a href="https://github.com/Chen-maker-pen/lifetime-100-years"><img src="./assets/lifetime.svg" width="100%" alt="LIFETIME: 100 Years — a village with a stilt house, mountains and rice fields" /></a></td>
+<td width="64%">
+<sub>03 / 3D GAME · WEBGL</sub>
+<h3><a href="https://github.com/Chen-maker-pen/lifetime-100-years">LIFETIME: 100 Years</a></h3>
+<p>A Myanmar-inspired 3D life simulation that runs in the browser: explore a village, mountain trails and Mandalay, and earn a living by farming and trading.</p>
+<ul>
+<li>Open world rendered with Three.js and WebGL 2, with first-person, third-person and drone cameras.</li>
+<li>Farming, trading and grid-based house building, driven by a shared clock for daylight, seasons and crop growth.</li>
+<li>Solo saves in the browser, plus a Friends World mode with invite codes, lobbies and chat over WebSockets on Cloudflare Durable Objects.</li>
+</ul>
+<p><sub>TypeScript · Three.js · WebGL · Vite · Blender · Cloudflare Workers · Vercel</sub></p>
+<a href="https://github.com/Chen-maker-pen/lifetime-100-years"><strong>Explore repository ↗</strong></a> &nbsp; · &nbsp; <a href="https://lifetime-100-years.vercel.app/">Play the demo ↗</a>
+</td>
+</tr>
+</table>
+
 [Explore all projects →](https://github.com/Chen-maker-pen?tab=repositories)
 
 ## Technical toolkit
@@ -54,10 +72,10 @@ Two production applications built for MOCOF, an interior design and renovation b
 | Area | Technologies |
 | :--- | :--- |
 | Languages | TypeScript, JavaScript, Python, Java, C, C# |
-| Frontend | React, Next.js, Vue, Vite, Tailwind CSS, Three.js, HTML, CSS |
-| Backend & data | Node.js, Express, Python, Firebase, MySQL, SQLite |
+| Frontend | React, Next.js, Vue, Vite, Tailwind CSS, Three.js, WebGL, HTML, CSS |
+| Backend & data | Node.js, Express, Python, WebSockets, Firebase, MySQL, SQLite |
 | AI | Gemini API, LLM-assisted extraction and automation |
-| Tools & platforms | Git, GitHub Actions, Vercel, Docker, Electron, VS Code |
+| Tools & platforms | Git, GitHub Actions, Vercel, Cloudflare Workers, Docker, Blender, Electron, VS Code |
 
 ## How I approach the work
 
