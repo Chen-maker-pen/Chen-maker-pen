@@ -8,7 +8,7 @@ Right now I'm focused on full-stack TypeScript and Python, applied AI with LLM A
 
 ## Selected work
 
-Two production applications built for MOCOF, an interior design and renovation business in the Klang Valley, plus a 3D browser game and a cross-platform mobile app I'm building.
+Two production applications built for MOCOF, an interior design and renovation business in the Klang Valley, plus a full-stack AI notes app, a 3D browser game and a cross-platform mobile app.
 
 <table>
 <tr>
@@ -82,6 +82,26 @@ Two production applications built for MOCOF, an interior design and renovation b
 </tr>
 </table>
 
+<table>
+<tr>
+<td width="36%"><a href="https://github.com/Chen-maker-pen/chit"><img src="./github-profile/assets/floorlog.svg" width="100%" alt="Chit floor-log notebook — an AI shift briefing above note cards with order, SKU and bin chips" /></a></td>
+<td width="64%">
+<sub>05 / FULL STACK · APPLIED AI</sub>
+<h3><a href="https://github.com/Chen-maker-pen/chit">Chit · Floor-Log Notebook for Warehouse &amp; Factory Teams</a></h3>
+<p>Replaces paper logs and chat threads on the warehouse floor, so the next shift sees what matters in one searchable place.</p>
+<ul>
+<li>Built a full-stack notes app for shift handovers, incident reports and stock issues, with create, edit, delete (with confirmation and undo), search and validation.</li>
+<li>Automatically detects order numbers, SKUs and bin locations in each note and turns them into clickable filter chips.</li>
+<li>Added an AI Shift Briefing that sorts notes into Urgent, This shift and FYI using the Claude API, with a rule-based fallback so it works without an API key.</li>
+<li>Added voice dictation in English, Malay, Chinese and Burmese using the browser's Web Speech API, plus light and dark modes.</li>
+<li>Developed with Claude as a coding assistant, wrote 54 automated tests, and deployed with Docker on Railway using persistent storage.</li>
+</ul>
+<p><sub>Vue 3 · Node.js · Express · SQLite · Docker · Claude API · Railway</sub></p>
+<a href="https://github.com/Chen-maker-pen/chit"><strong>Explore repository ↗</strong></a> &nbsp; · &nbsp; <a href="https://chit-production-221e7a72.up.railway.app">Chit Live Demo ↗</a>
+</td>
+</tr>
+</table>
+
 [Explore all projects →](https://github.com/Chen-maker-pen?tab=repositories)
 
 ## Technical toolkit
@@ -89,11 +109,11 @@ Two production applications built for MOCOF, an interior design and renovation b
 | Area | Technologies |
 | :--- | :--- |
 | Languages | TypeScript, JavaScript, Python, Dart, Java, C, C# |
-| Frontend | React, Next.js, Vue, Vite, Tailwind CSS, Three.js, WebGL, HTML, CSS |
+| Frontend | React, Next.js, Vue 3, Vite, Tailwind CSS, Three.js, WebGL, HTML, CSS |
 | Backend & data | Node.js, Express, Python, WebSockets, Firebase, MySQL, SQLite |
 | Mobile | Flutter, Android, iOS, Firebase Auth, Cloud Firestore |
-| AI | Gemini API, Google ML Kit, LLM-assisted extraction and automation |
-| Tools & platforms | Git, GitHub Actions, Vercel, Cloudflare Workers, Docker, Blender, Electron, VS Code |
+| AI | Claude API, Gemini API, Google ML Kit, LLM-assisted extraction and automation |
+| Tools & platforms | Git, GitHub Actions, Vercel, Railway, Cloudflare Workers, Docker, Blender, Electron, VS Code |
 
 ## How I approach the work
 
