@@ -9,7 +9,7 @@ Right now I'm focused on full-stack TypeScript and Python, applied AI with LLM A
 
 ## Selected work
 
-Two production applications built for MOCOF, an interior design and renovation business in the Klang Valley, plus a full-stack AI notes app, a 3D browser game and a cross-platform mobile app.
+Two production applications built for MOCOF, an interior design and renovation business in the Klang Valley, plus a full-stack AI notes app, a CakePHP reporting system, a 3D browser game and a cross-platform mobile app.
 
 <table>
 <tr>
@@ -103,15 +103,34 @@ Two production applications built for MOCOF, an interior design and renovation b
 </tr>
 </table>
 
+<table>
+<tr>
+<td width="36%"><a href="https://github.com/Chen-maker-pen/horenso-daily-report"><img src="./assets/horenso.svg" width="100%" alt="Ho-Ren-So Daily Report — report, update and consult cards moving from draft to reviewed with a mentor stamp" /></a></td>
+<td width="64%">
+<sub>06 / BACKEND · PHP</sub>
+<h3><a href="https://github.com/Chen-maker-pen/horenso-daily-report">Ho-Ren-So Daily Report System (報連相 日報)</a></h3>
+<p>A CakePHP 5 web app where interns post a daily Ho-Ren-So report (報告 report, 連絡 update, 相談 consult) and mentors review it and comment, in English and Japanese.</p>
+<ul>
+<li>Role-based access for Admin, Mentor and Intern, with one policy class per resource and an authorization check enforced on every action.</li>
+<li>Draft → submitted → reviewed / needs-revision workflow, with review and comment saved in one transaction by an injected service.</li>
+<li>Role-specific dashboards, filterable report lists, and a full Japanese translation guarded by a test.</li>
+<li>110 PHPUnit tests, PHPStan level 8 and PHPCS, run by GitHub Actions on SQLite and MySQL 8; deployed with Docker on Render.</li>
+</ul>
+<p><sub>PHP 8.2 · CakePHP 5 · MySQL 8 · Bootstrap 5 · PHPUnit · PHPStan · GitHub Actions · Docker</sub></p>
+<a href="https://github.com/Chen-maker-pen/horenso-daily-report"><strong>Explore repository ↗</strong></a> &nbsp; · &nbsp; <a href="https://horenso-daily-report.onrender.com">Live demo ↗</a>
+</td>
+</tr>
+</table>
+
 [Explore all projects →](https://github.com/Chen-maker-pen?tab=repositories)
 
 ## Technical toolkit
 
 | Area | Technologies |
 | :--- | :--- |
-| Languages | TypeScript, JavaScript, Python, Dart, Java, C, C# |
+| Languages | TypeScript, JavaScript, Python, PHP, Dart, Java, C, C# |
 | Frontend | React, Next.js, Vue 3, Vite, Tailwind CSS, Three.js, WebGL, HTML, CSS |
-| Backend & data | Node.js, Express, Python, WebSockets, Firebase, MySQL, SQLite |
+| Backend & data | Node.js, Express, Python, CakePHP, WebSockets, Firebase, MySQL, SQLite |
 | Mobile | Flutter, Android, iOS, Firebase Auth, Cloud Firestore |
 | AI | Claude API, Gemini API, Google ML Kit, LLM-assisted extraction and automation |
 | Tools & platforms | Git, GitHub Actions, Vercel, Railway, Cloudflare Workers, Docker, Blender, Electron, VS Code |

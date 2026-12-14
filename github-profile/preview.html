@@ -8,7 +8,7 @@
 <p>I'm <strong>Chit Naing</strong>, a full-stack software engineer based in <strong>Kuala Lumpur, Malaysia</strong>. I build production web applications for real businesses: customer-facing sites, interactive 3D tools, and AI-assisted workflows that replace manual, error-prone work.</p>
 <p>Right now I'm focused on full-stack TypeScript and Python, applied AI with LLM APIs, and shipping reliable systems on Vercel with tests and CI behind them.</p>
 <h2>Selected work</h2>
-<p>Two production applications built for MOCOF, an interior design and renovation business in the Klang Valley, plus a full-stack AI notes app, a 3D browser game and a cross-platform mobile app.</p>
+<p>Two production applications built for MOCOF, an interior design and renovation business in the Klang Valley, plus a full-stack AI notes app, a CakePHP reporting system, a 3D browser game and a cross-platform mobile app.</p>
 <table>
 <tr>
 <td width="36%"><a href="https://github.com/Chen-maker-pen/mocof-renovation-studio"><img src="./assets/renovation.svg" width="100%" alt="MOCOF Renovation Studio — a 2D floor plan becoming a 3D room" /></a></td>
@@ -101,6 +101,25 @@
 </tr>
 </table>
 
+<table>
+<tr>
+<td width="36%"><a href="https://github.com/Chen-maker-pen/horenso-daily-report"><img src="./assets/horenso.svg" width="100%" alt="Ho-Ren-So Daily Report — report, update and consult cards moving from draft to reviewed with a mentor stamp" /></a></td>
+<td width="64%">
+<sub>06 / BACKEND · PHP</sub>
+<h3><a href="https://github.com/Chen-maker-pen/horenso-daily-report">Ho-Ren-So Daily Report System (報連相 日報)</a></h3>
+<p>A CakePHP 5 web app where interns post a daily Ho-Ren-So report (報告 report, 連絡 update, 相談 consult) and mentors review it and comment, in English and Japanese.</p>
+<ul>
+<li>Role-based access for Admin, Mentor and Intern, with one policy class per resource and an authorization check enforced on every action.</li>
+<li>Draft → submitted → reviewed / needs-revision workflow, with review and comment saved in one transaction by an injected service.</li>
+<li>Role-specific dashboards, filterable report lists, and a full Japanese translation guarded by a test.</li>
+<li>110 PHPUnit tests, PHPStan level 8 and PHPCS, run by GitHub Actions on SQLite and MySQL 8; deployed with Docker on Render.</li>
+</ul>
+<p><sub>PHP 8.2 · CakePHP 5 · MySQL 8 · Bootstrap 5 · PHPUnit · PHPStan · GitHub Actions · Docker</sub></p>
+<a href="https://github.com/Chen-maker-pen/horenso-daily-report"><strong>Explore repository ↗</strong></a> &nbsp; · &nbsp; <a href="https://horenso-daily-report.onrender.com">Live demo ↗</a>
+</td>
+</tr>
+</table>
+
 <p><a href="https://github.com/Chen-maker-pen?tab=repositories">Explore all projects →</a></p>
 <h2>Technical toolkit</h2>
 <table>
@@ -113,7 +132,7 @@
 <tbody>
 <tr>
 <td style="text-align: left;">Languages</td>
-<td style="text-align: left;">TypeScript, JavaScript, Python, Dart, Java, C, C#</td>
+<td style="text-align: left;">TypeScript, JavaScript, Python, PHP, Dart, Java, C, C#</td>
 </tr>
 <tr>
 <td style="text-align: left;">Frontend</td>
@@ -121,7 +140,7 @@
 </tr>
 <tr>
 <td style="text-align: left;">Backend &amp; data</td>
-<td style="text-align: left;">Node.js, Express, Python, WebSockets, Firebase, MySQL, SQLite</td>
+<td style="text-align: left;">Node.js, Express, Python, CakePHP, WebSockets, Firebase, MySQL, SQLite</td>
 </tr>
 <tr>
 <td style="text-align: left;">Mobile</td>
