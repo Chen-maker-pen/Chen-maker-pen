@@ -144,4 +144,4 @@ Two production applications built for MOCOF, an interior design and renovation b
 
 ---
 
-**Have a look at what I'm building.** [Visit my portfolio ↗](https://chit-naing-portfolio.vercel.app/) · [View my résumé ↗](https://drive.google.com/file/d/1e8TVcxnERbwwUgJrHTDnj3TcUw_70IOZ/view?usp=sharing) · [GitHub ↗](https://github.com/Chen-maker-pen)
+**Have a look at what I'm building.** [Visit my portfolio ↗](https://chit-naing-portfolio.vercel.app/) · [View my résumé ↗](https://drive.google.com/drive/folders/1QWsg5Gm3pK79JtAcNHxI_bSpu29B3ylG?usp=sharing) · [GitHub ↗](https://github.com/Chen-maker-pen)
