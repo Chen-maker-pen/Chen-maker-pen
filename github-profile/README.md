@@ -13,8 +13,8 @@ Two production applications built for MOCOF, an interior design and renovation b
 
 <table>
 <tr>
-<td width="36%"><a href="https://github.com/Chen-maker-pen/mocof-renovation-studio"><img src="./assets/logos/renovation-studio.jpg" width="100%" alt="MOCOF Renovation Studio logo" /></a></td>
-<td width="64%">
+<td width="38%" valign="top"><a href="https://github.com/Chen-maker-pen/mocof-renovation-studio"><img src="./assets/logos/renovation-studio.webp" width="100%" alt="MOCOF Renovation Studio logo" /></a></td>
+<td width="62%">
 <sub>01 / PRODUCT ENGINEERING</sub>
 <h3><a href="https://github.com/Chen-maker-pen/mocof-renovation-studio">MOCOF Renovation Studio</a></h3>
 <p>A business website and online design studio where customers estimate their budget, plan their home in 2D and 3D, and send a structured enquiry to the team.</p>
@@ -31,8 +31,8 @@ Two production applications built for MOCOF, an interior design and renovation b
 
 <table>
 <tr>
-<td width="36%"><a href="https://github.com/Chen-maker-pen/mocof-ai-quotation-converter"><img src="./assets/logos/quotation-converter.jpg" width="100%" alt="MOCOF AI Quotation Converter logo" /></a></td>
-<td width="64%">
+<td width="38%" valign="top"><a href="https://github.com/Chen-maker-pen/mocof-ai-quotation-converter"><img src="./assets/logos/quotation-converter.webp" width="100%" alt="MOCOF AI Quotation Converter logo" /></a></td>
+<td width="62%">
 <sub>02 / APPLIED AI · WORKFLOW AUTOMATION</sub>
 <h3><a href="https://github.com/Chen-maker-pen/mocof-ai-quotation-converter">MOCOF AI Quotation Converter</a></h3>
 <p>Turns Chinese supplier renovation quotations (Excel or PDF) into editable, customer-ready quotations in MYR.</p>
@@ -49,8 +49,8 @@ Two production applications built for MOCOF, an interior design and renovation b
 
 <table>
 <tr>
-<td width="36%"><a href="https://github.com/Chen-maker-pen/lifetime-100-years"><img src="./assets/logos/lifetime-100-years.jpg" width="100%" alt="LIFETIME: 100 Years logo" /></a></td>
-<td width="64%">
+<td width="38%" valign="top"><a href="https://github.com/Chen-maker-pen/lifetime-100-years"><img src="./assets/logos/lifetime-100-years.webp" width="100%" alt="LIFETIME: 100 Years logo" /></a></td>
+<td width="62%">
 <sub>03 / 3D GAME · WEBGL</sub>
 <h3><a href="https://github.com/Chen-maker-pen/lifetime-100-years">LIFETIME: 100 Years</a></h3>
 <p>A Myanmar-inspired 3D life simulation that runs in the browser: explore a village, mountain trails and Mandalay, and earn a living by farming and trading.</p>
@@ -67,8 +67,8 @@ Two production applications built for MOCOF, an interior design and renovation b
 
 <table>
 <tr>
-<td width="36%"><a href="https://github.com/Chen-maker-pen/chit-reminder"><img src="./assets/logos/chit-reminder.jpg" width="100%" alt="Chit · Chat → Reminder logo" /></a></td>
-<td width="64%">
+<td width="38%" valign="top"><a href="https://github.com/Chen-maker-pen/chit-reminder"><img src="./assets/logos/chit-reminder.webp" width="100%" alt="Chit · Chat → Reminder logo" /></a></td>
+<td width="62%">
 <sub>04 / MOBILE · FLUTTER</sub>
 <h3><a href="https://github.com/Chen-maker-pen/chit-reminder">Chit · Chat → Reminder</a></h3>
 <p>A Flutter app for Android and iOS that turns chat messages and screenshots into reminders, in Myanmar, English and Chinese.</p>
@@ -85,8 +85,8 @@ Two production applications built for MOCOF, an interior design and renovation b
 
 <table>
 <tr>
-<td width="36%"><a href="https://github.com/Chen-maker-pen/chit"><img src="./assets/logos/chit-floor-log.jpg" width="100%" alt="Chit · Floor-Log logo" /></a></td>
-<td width="64%">
+<td width="38%" valign="top"><a href="https://github.com/Chen-maker-pen/chit"><img src="./assets/logos/chit-floor-log.webp" width="100%" alt="Chit · Floor-Log logo" /></a></td>
+<td width="62%">
 <sub>05 / FULL STACK · APPLIED AI</sub>
 <h3><a href="https://github.com/Chen-maker-pen/chit">Chit · Floor-Log Notebook for Warehouse &amp; Factory Teams</a></h3>
 <p>Replaces paper logs and chat threads on the warehouse floor, so the next shift sees what matters in one searchable place.</p>
@@ -105,8 +105,8 @@ Two production applications built for MOCOF, an interior design and renovation b
 
 <table>
 <tr>
-<td width="36%"><a href="https://github.com/Chen-maker-pen/horenso-daily-report"><img src="./assets/logos/horenso-daily-report.jpg" width="100%" alt="Ho-Ren-So Daily Report System logo" /></a></td>
-<td width="64%">
+<td width="38%" valign="top"><a href="https://github.com/Chen-maker-pen/horenso-daily-report"><img src="./assets/logos/horenso-daily-report.webp" width="100%" alt="Ho-Ren-So Daily Report System logo" /></a></td>
+<td width="62%">
 <sub>06 / BACKEND · PHP</sub>
 <h3><a href="https://github.com/Chen-maker-pen/horenso-daily-report">Ho-Ren-So Daily Report System (報連相 日報)</a></h3>
 <p>A CakePHP 5 web app where interns post a daily Ho-Ren-So report (報告 report, 連絡 update, 相談 consult) and mentors review it and comment, in English and Japanese.</p>
