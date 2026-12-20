@@ -13,7 +13,7 @@ Two production applications built for MOCOF, an interior design and renovation b
 
 <table>
 <tr>
-<td width="36%"><a href="https://github.com/Chen-maker-pen/mocof-renovation-studio"><img src="./assets/renovation.svg" width="100%" alt="MOCOF Renovation Studio — a 2D floor plan becoming a 3D room" /></a></td>
+<td width="36%"><a href="https://github.com/Chen-maker-pen/mocof-renovation-studio"><img src="./assets/logos/renovation-studio.jpg" width="100%" alt="MOCOF Renovation Studio logo" /></a></td>
 <td width="64%">
 <sub>01 / PRODUCT ENGINEERING</sub>
 <h3><a href="https://github.com/Chen-maker-pen/mocof-renovation-studio">MOCOF Renovation Studio</a></h3>
@@ -31,7 +31,7 @@ Two production applications built for MOCOF, an interior design and renovation b
 
 <table>
 <tr>
-<td width="36%"><a href="https://github.com/Chen-maker-pen/mocof-ai-quotation-converter"><img src="./assets/converter.svg" width="100%" alt="MOCOF AI Quotation Converter — a Chinese supplier quotation converted by AI into a spreadsheet" /></a></td>
+<td width="36%"><a href="https://github.com/Chen-maker-pen/mocof-ai-quotation-converter"><img src="./assets/logos/quotation-converter.jpg" width="100%" alt="MOCOF AI Quotation Converter logo" /></a></td>
 <td width="64%">
 <sub>02 / APPLIED AI · WORKFLOW AUTOMATION</sub>
 <h3><a href="https://github.com/Chen-maker-pen/mocof-ai-quotation-converter">MOCOF AI Quotation Converter</a></h3>
@@ -49,7 +49,7 @@ Two production applications built for MOCOF, an interior design and renovation b
 
 <table>
 <tr>
-<td width="36%"><a href="https://github.com/Chen-maker-pen/lifetime-100-years"><img src="./assets/lifetime.svg" width="100%" alt="LIFETIME: 100 Years — a village with a stilt house, mountains and rice fields" /></a></td>
+<td width="36%"><a href="https://github.com/Chen-maker-pen/lifetime-100-years"><img src="./assets/logos/lifetime-100-years.jpg" width="100%" alt="LIFETIME: 100 Years logo" /></a></td>
 <td width="64%">
 <sub>03 / 3D GAME · WEBGL</sub>
 <h3><a href="https://github.com/Chen-maker-pen/lifetime-100-years">LIFETIME: 100 Years</a></h3>
@@ -67,7 +67,7 @@ Two production applications built for MOCOF, an interior design and renovation b
 
 <table>
 <tr>
-<td width="36%"><a href="https://github.com/Chen-maker-pen/chit-reminder"><img src="./assets/reminder.svg" width="100%" alt="Chit — chat messages turned into reminders on a phone" /></a></td>
+<td width="36%"><a href="https://github.com/Chen-maker-pen/chit-reminder"><img src="./assets/logos/chit-reminder.jpg" width="100%" alt="Chit · Chat → Reminder logo" /></a></td>
 <td width="64%">
 <sub>04 / MOBILE · FLUTTER</sub>
 <h3><a href="https://github.com/Chen-maker-pen/chit-reminder">Chit · Chat → Reminder</a></h3>
@@ -85,7 +85,7 @@ Two production applications built for MOCOF, an interior design and renovation b
 
 <table>
 <tr>
-<td width="36%"><a href="https://github.com/Chen-maker-pen/chit"><img src="./assets/floorlog.svg" width="100%" alt="Chit floor-log notebook — an AI shift briefing above note cards with order, SKU and bin chips" /></a></td>
+<td width="36%"><a href="https://github.com/Chen-maker-pen/chit"><img src="./assets/logos/chit-floor-log.jpg" width="100%" alt="Chit · Floor-Log logo" /></a></td>
 <td width="64%">
 <sub>05 / FULL STACK · APPLIED AI</sub>
 <h3><a href="https://github.com/Chen-maker-pen/chit">Chit · Floor-Log Notebook for Warehouse &amp; Factory Teams</a></h3>
@@ -105,7 +105,7 @@ Two production applications built for MOCOF, an interior design and renovation b
 
 <table>
 <tr>
-<td width="36%"><a href="https://github.com/Chen-maker-pen/horenso-daily-report"><img src="./assets/horenso.svg" width="100%" alt="Ho-Ren-So Daily Report — report, update and consult cards moving from draft to reviewed with a mentor stamp" /></a></td>
+<td width="36%"><a href="https://github.com/Chen-maker-pen/horenso-daily-report"><img src="./assets/logos/horenso-daily-report.jpg" width="100%" alt="Ho-Ren-So Daily Report System logo" /></a></td>
 <td width="64%">
 <sub>06 / BACKEND · PHP</sub>
 <h3><a href="https://github.com/Chen-maker-pen/horenso-daily-report">Ho-Ren-So Daily Report System (報連相 日報)</a></h3>
@@ -145,4 +145,4 @@ Two production applications built for MOCOF, an interior design and renovation b
 
 ---
 
-**Have a look at what I'm building.** [Visit my portfolio ↗](https://chit-naing-portfolio.vercel.app/) · [View my résumé ↗](https://drive.google.com/file/d/1e8TVcxnERbwwUgJrHTDnj3TcUw_70IOZ/view?usp=sharing) · [GitHub ↗](https://github.com/Chen-maker-pen)
+**Have a look at what I'm building.** [Visit my portfolio ↗](https://chit-naing-portfolio.vercel.app/) · [View my résumé ↗](https://drive.google.com/drive/folders/1QWsg5Gm3pK79JtAcNHxI_bSpu29B3ylG?usp=sharing) · [GitHub ↗](https://github.com/Chen-maker-pen)
